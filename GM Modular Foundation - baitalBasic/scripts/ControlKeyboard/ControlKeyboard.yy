@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ControlKeyboard",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ControlKeyboard",
+  "parent":{
+    "name":"Controls",
+    "path":"folders/Constructors/Controls.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

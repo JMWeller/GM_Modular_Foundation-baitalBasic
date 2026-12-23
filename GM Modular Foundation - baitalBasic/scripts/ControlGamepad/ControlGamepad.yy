@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ControlGamepad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ControlGamepad",
+  "parent":{
+    "name":"Controls",
+    "path":"folders/Constructors/Controls.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

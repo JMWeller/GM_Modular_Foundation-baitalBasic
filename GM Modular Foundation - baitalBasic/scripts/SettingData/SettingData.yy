@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SettingData",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SettingData",
+  "parent":{
+    "name":"Data",
+    "path":"folders/Constructors/Data.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,17 @@
+id,en,es
+package: title,,
+game_title,title,título
+start_game,start,comenzar
+load_save_file,load save,cargar guardar
+time,time,tiempo
+config,config,configuración
+exit,exit,salida
+,,
+package: character,,
+name,name,nombre
+tribe,tribe,tribu
+skills,skills,habilidades
+guns,guns,armas
+swords,swords,espadas
+magic,magic,magia
+error,error,error

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"load_translations",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"load_translations",
+  "parent":{
+    "name":"Localization",
+    "path":"folders/Scripts/Data/Localization.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
