@@ -1,6 +1,7 @@
+#macro GUI_GAP_DEFAULT 4
 function UIElement(_id = undefined) constructor {
 	
-	panel = undefined;
+	manager = undefined;
 	
 	id = _id;
 	
@@ -28,5 +29,17 @@ function UIElement(_id = undefined) constructor {
 	
 	static clean = function(){};
 	
-	static autosize = function() {};
+	static autosize = function(_gap) {};
+	
+	static get_hovering = function(_cx, _cy, _xoffset = 0, _yoffset = 0) {
+		var _x = x + _xoffset;
+		var _y = y + _yoffset;
+		
+		return point_in_rectangle(_cx, _cy, _x, _y, _x + sprite_width, _y + sprite_height);
+	}
+	
+	static on_hover = function() {};
+	static on_hover_end = function() {};
+	
+	static setup = function(_sprite, _sprite_index, _width, _height) {}
 }

@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"UISlider",
+  "%Name":"ui_preset_title",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"UISlider",
+  "name":"ui_preset_title",
   "parent":{
-    "name":"UI",
-    "path":"folders/Constructors/UI.yy",
+    "name":"UI Presets",
+    "path":"folders/Scripts/UI Presets.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -1,64 +1,61 @@
 function UIText(_id = undefined) : UIElement(_id = undefined) constructor {
+	
 	id = _id;
 	
-	is_draw_sprite = true;
-	is_text_centered = true;
+	text = "";
 	
 	text_x_offset = 0;
 	text_y_offset = 0;
 	
-	font = f_text01;
-	text = "unset";
-	
-	static set_text = function(_text, _localize = true, _localize_replacement_array = []) {
-		
-		if _localize {
-			_text = get_translation(_text, _localize_replacement_array);	
+	static set_text = function(_text, _is_localized = true, _replacement_array = []) {
+		var _t = _text;
+		if _is_localized {
+			_t = get_translation(_text, _replacement_array);	
 		}
-		
-		text = _text;
-		
+		text = _t;
 	}
 	
-	draw_halign = fa_left;
-	draw_valign = fa_top;
+	text_color = c_white;
+	font = f_text01;
 	
-	
+	is_drawing_sprite = true;
+	is_text_centered = true;
 	
 	static draw = function(_xoffset = 0, _yoffset = 0) {
 		
-		if is_draw_sprite {
-			draw_sprite_stretched(sprite_index, image_index, x + _xoffset, y + _yoffset, sprite_width, sprite_height);
-		}
+		draw_sprite_stretched(sprite_index, image_index, x + _xoffset, y + _yoffset, sprite_width, sprite_height);
 		
-		draw_set_font(font);
+		draw_set_font(font)
+		draw_set_colour(text_color);
 		
-		if !is_text_centered {
-			draw_set_halign(draw_halign);
-			draw_set_halign(draw_valign);
+		var _x = x + text_x_offset;
+		var _y = y + text_y_offset;
+		
+		if is_text_centered {
 			
-			draw_text(x + text_x_offset, y + text_y_offset, text);
-					
-		}
-		else {
+			draw_set_halign(fa_center);	
+			draw_set_valign(fa_middle);	
 			
-			draw_set_halign(fa_center);
-			draw_set_valign(fa_middle);
-			
-			draw_text(x + sprite_width/2, y + sprite_height/2, text);
+			_x += sprite_width/2;
+			_y += sprite_height/2;
 			
 		}
 		
-		draw_set_halign(fa_left);
-		draw_set_halign(fa_top);	
+		draw_text(_x, _y, text);	
+		
+		draw_set_halign(fa_left);	
+		draw_set_valign(fa_top);	
+		
+		draw_set_colour(c_white);
+		
+	}	
+	
+	static autosize = function(_gap) {
+		draw_set_font(f_text01);
+		sprite_width = string_width(text) + _gap*2;
+		sprite_height = string_height(text) + _gap*2;
+		
 	}
 	
-	static autosize = function(_gap = 4) {
-		
-		draw_set_font(font);
-		var _tw = string_width(text);
-		var _th = string_height(text);
-		sprite_width = _tw + _gap*2;
-		sprite_height = _th + _gap*2;
-	}
+
 }

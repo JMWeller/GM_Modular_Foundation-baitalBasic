@@ -33,7 +33,7 @@ function get_translation(_key = "error", _replacement_array = ["jimmy", "bob"]) 
 	// replacement array works like "this is a translation, wow you are so cool {r0}, im just stupid {r1}."
 	// the indexi in the array replace these
 	
-	if !ds_map_exists(global.translations, _key) {return _key};
+	if !ds_map_exists(global.translations, _key) or !ds_exists(global.translations, ds_type_map) {return _key};
 	
 	var _text = ds_map_find_value(global.translations, _key);
 	

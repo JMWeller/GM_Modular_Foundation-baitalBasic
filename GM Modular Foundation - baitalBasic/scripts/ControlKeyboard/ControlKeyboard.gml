@@ -12,6 +12,8 @@ function ControlKeyboard() constructor {
 	
 	action_use = [mb_left, KEYBOARD_CONTROL_TYPE.MOUSE];
 	
+	ui_activate = [mb_left, KEYBOARD_CONTROL_TYPE.MOUSE]
+	
 	static check = function(_key) {
 		
 		switch _key[1] {
@@ -37,4 +39,4 @@ function ControlKeyboard() constructor {
 		
 }
 
-global.control_keyboard = new ControlGamepad(); 
+global.control_keyboard = new ControlKeyboard(); 

@@ -1,3 +1,0 @@
-function UISlider() : UIElement() constructor {
-
-}
