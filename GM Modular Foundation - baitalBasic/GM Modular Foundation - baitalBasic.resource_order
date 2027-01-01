@@ -8,6 +8,7 @@
     {"name":"Objects","order":3,"path":"folders/Objects.yy",},
     {"name":"System","order":1,"path":"folders/Objects/System.yy",},
     {"name":"Scripts","order":2,"path":"folders/Scripts.yy",},
+    {"name":"Audio","order":3,"path":"folders/Scripts/Audio.yy",},
     {"name":"Data","order":1,"path":"folders/Scripts/Data.yy",},
     {"name":"Localization","order":2,"path":"folders/Scripts/Data/Localization.yy",},
     {"name":"UI Presets","order":2,"path":"folders/Scripts/UI Presets.yy",},
@@ -20,7 +21,10 @@
     {"name":"ControlGamepad","order":1,"path":"scripts/ControlGamepad/ControlGamepad.yy",},
     {"name":"json_read","order":1,"path":"scripts/json_read/json_read.yy",},
     {"name":"struct_overwrite","order":3,"path":"scripts/struct_overwrite/struct_overwrite.yy",},
+    {"name":"ui_preset_settings","order":1,"path":"scripts/ui_preset_settings/ui_preset_settings.yy",},
     {"name":"UIButton","order":2,"path":"scripts/UIButton/UIButton.yy",},
+    {"name":"UISlider","order":3,"path":"scripts/UISlider/UISlider.yy",},
+    {"name":"UISliderVertical","order":4,"path":"scripts/UISliderVertical/UISliderVertical.yy",},
     {"name":"UIText","order":1,"path":"scripts/UIText/UIText.yy",},
   ],
 }

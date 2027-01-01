@@ -6,6 +6,11 @@ global.ui_hovered_element = undefined;
 global.ui_pressing = false;
 global.ui_pressed = false;
 
+transition_amount = 0;
+transition_speed = .2;
+is_transitioning_out = false;
+transition_out_preset_script = undefined; // when transitioning out is complete, will the manager load a new preset?
+
 elements = [];
 
 find_element_struct = function(_id) {
@@ -51,13 +56,18 @@ add_element = function(_element) {
 
 get_topmost_element = function() {
 	
-	for (var i = array_length(elements) - 1; i > 0 ; i--) {
+	for (var i = array_length(elements) - 1; i >= 0 ; i--) {
 	    if elements[i].get_hovering(global.ui_cx, global.ui_cy) {
 			return elements[i];	
 		}
 	}
 	
 	return undefined;
+}
+
+start_transition = function(_transition_out_preset = undefined) {
+	is_transitioning_out = true;
+	transition_out_preset_script = _transition_out_preset;
 }
 
 organize_vertical = function(_common_x, _start_y, _gap = GUI_GAP_DEFAULT, _start = 0, _end = array_length(elements)) {
@@ -70,4 +80,13 @@ organize_vertical = function(_common_x, _start_y, _gap = GUI_GAP_DEFAULT, _start
 		_y += elements[i].sprite_height + _gap;
 	}	
 	
+}
+	
+	
+organize_center = function(_x, _start = 0, _end = array_length(elements)) {
+	
+	for (var i = _start; i < _end; ++i) {
+		elements[i].set_position(_x - elements[i].sprite_width/2, elements[i].y);
+
+	}		
 }

@@ -51,7 +51,7 @@ function UIText(_id = undefined) : UIElement(_id = undefined) constructor {
 	}	
 	
 	static autosize = function(_gap) {
-		draw_set_font(f_text01);
+		draw_set_font(font);
 		sprite_width = string_width(text) + _gap*2;
 		sprite_height = string_height(text) + _gap*2;
 		

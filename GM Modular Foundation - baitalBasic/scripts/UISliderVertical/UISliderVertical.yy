@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UISliderVertical",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UISliderVertical",
+  "parent":{
+    "name":"UI",
+    "path":"folders/Constructors/UI.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

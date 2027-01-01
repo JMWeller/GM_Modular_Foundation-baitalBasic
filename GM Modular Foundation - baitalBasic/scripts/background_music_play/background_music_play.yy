@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"background_music_play",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"background_music_play",
+  "parent":{
+    "name":"Audio",
+    "path":"folders/Scripts/Audio.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

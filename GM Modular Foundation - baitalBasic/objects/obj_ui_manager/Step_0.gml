@@ -14,7 +14,30 @@ else {
 		
 }
 
+if is_transitioning_out {
+	if transition_amount != 0 {
+		transition_amount = lerp(transition_amount, 0, transition_speed*2);
+	}
+	else {
+		if !is_undefined(transition_out_preset_script) {
+			clear_elements();
+			script_execute(transition_out_preset_script);	
+			is_transitioning_out = false;
+		}
+		else {
+			clear_elements();
+			instance_destroy()
+		}
+	}
+	exit;
+}
+
+if transition_amount != 1 {
+	transition_amount = lerp(transition_amount, 1, transition_speed);
+}
+
 if array_length(elements) > 0 {
+	
 	var _new_hovered_element = get_topmost_element();
 	
 	if _new_hovered_element != global.ui_hovered_element {
@@ -29,4 +52,9 @@ if array_length(elements) > 0 {
 	if !is_undefined(global.ui_hovered_element) {
 		global.ui_hovered_element.on_hover();	
 	}
+	
+	for (var i = 0; i < array_length(elements) ; ++i) {
+		elements[i].step();
+	}		
+	
 }
